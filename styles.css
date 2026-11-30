@@ -31,52 +31,21 @@
     background: var(--green-dark);
   }
 
-  .hero-nav {
-    display: flex;
-    flex-direction: row-reverse;
-    justify-content: space-between;
-    align-items: center;
-    padding: 1rem 2rem;
-    background: #2e4430;
-    border-bottom: 1px solid rgba(255,255,255,0.08);
-  }
-
-  .logo-wrap {
-    display: flex;
-    align-items: center;
-    gap: 0.8rem;
-  }
-
-  .logo-img {
-    height: 32px;
-    width: auto;
-    display: block;
-    flex-shrink: 0;
-  }
-
-  .logo-circle {
-    width: 54px;
-    height: 54px;
-    border-radius: 50%;
-    background: var(--red);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    flex-shrink: 0;
-  }
-
-  .hero-nav-links {
-    font-size: 14px;
-    color: rgba(255,255,255,0.7);
-    display: flex;
-    gap: 0.4rem;
-    align-items: center;
-  }
-  .hero-nav-links .sep { opacity: 0.35; margin: 0 0.1rem; }
-
   .hero-body {
+    position: relative;
     text-align: center;
-    padding: 2.5rem 2rem 0.75rem;
+    padding: 1.5rem 2rem 0.75rem;
+  }
+
+  .hero-logo {
+    position: absolute;
+    top: 1.15rem;
+    left: 1.5rem;
+    width: 72px;
+    height: 72px;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
   }
 
   .hero-name {
@@ -84,7 +53,7 @@
     font-weight: 700;
     color: rgba(255,255,255,0.9);
     margin-bottom: 1rem;
-    margin-top: -1.2rem;
+    margin-top: 0.55rem;
   }
 
   .hero-body h1 {
@@ -446,6 +415,9 @@
     gap: 0.9rem;
     flex-wrap: wrap;
   }
+  .contact-btns + .contact-btns {
+    margin-top: 0.9rem;
+  }
   .btn-contact {
     display: inline-flex;
     align-items: center;
@@ -470,23 +442,6 @@
     padding: 1.15rem 2.5rem 1rem;
     text-align: center;
     border-top: 1px solid rgba(255,255,255,0.07);
-  }
-  .footer-links {
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 0.35rem 1.35rem;
-    margin-bottom: 0.55rem;
-  }
-  .footer-links a {
-    font-size: 0.8rem;
-    font-weight: 500;
-    color: rgba(255,255,255,0.78);
-    text-decoration: none;
-  }
-  .footer-links a:hover {
-    color: #fff;
-    text-decoration: underline;
   }
   footer p { font-size: 0.75rem; color: rgba(255,255,255,0.28); }
 
@@ -543,9 +498,14 @@
     }
     .services-grid { grid-template-columns: 1fr; }
     .page-section { padding: 2.5rem 1.25rem; }
-    .hero-nav { padding: 0.85rem 1.25rem; }
-    .hero-nav-links { display: none; }
-    .logo-img { height: 20px; }
+    .hero-body { padding: 4.75rem 1.25rem 0.75rem; }
+    .hero-logo {
+      width: 58px;
+      height: 58px;
+      top: 0.85rem;
+      left: 0.9rem;
+    }
+    .hero-name { margin-top: 0; }
     .hero-tagline-mobile { display: block; }
     .hero-name { font-size: 1.5rem; }
     .hero-body h1 { font-size: clamp(1.5rem, 5vw, 1.85rem); }
