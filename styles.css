@@ -467,9 +467,26 @@
   /* ══ FOOTER ══ */
   footer {
     background: #2e4430;
-    padding: 1rem 2.5rem;
+    padding: 1.15rem 2.5rem 1rem;
     text-align: center;
     border-top: 1px solid rgba(255,255,255,0.07);
+  }
+  .footer-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 0.35rem 1.35rem;
+    margin-bottom: 0.55rem;
+  }
+  .footer-links a {
+    font-size: 0.8rem;
+    font-weight: 500;
+    color: rgba(255,255,255,0.78);
+    text-decoration: none;
+  }
+  .footer-links a:hover {
+    color: #fff;
+    text-decoration: underline;
   }
   footer p { font-size: 0.75rem; color: rgba(255,255,255,0.28); }
 
